@@ -13,75 +13,82 @@ const ContactMe = () => {
   return (
     <Layout>
       <div
-        className="min-h-screen flex items-center justify-center"
+        className="min-h-screen flex items-center justify-center bg-fixed bg-center bg-cover"
         style={{
-          backgroundImage: "url('../../public/contact.avif')", // Use public folder path
-          backgroundSize: "cover",
-          backgroundPosition: "center",
+          backgroundImage: "url('/contact.avif')",
         }}
       >
-        <div className="max-w-xl mx-auto p-6 bg-amber-200 rounded shadow-lg backdrop-blur-sm flex flex-col items-center h-60 w-full">
-          <h2 className="text-2xl font-bold mb-4">Contact Me</h2>
+        <div className="bg-white/20 backdrop-blur-md rounded-xl shadow-xl p-8 max-w-2xl w-full mx-4 text-center text-gray-100">
+          <h2 className="text-3xl font-bold mb-4">Get in Touch</h2>
+          <p className="mb-6 text-gray-200">
+            Feel free to reach out through any platform below!
+          </p>
 
-          {/* Social & Contact Links */}
-          <div className="flex flex-wrap gap-6 mb-6 justify-center">
+          <div className="flex flex-wrap justify-center gap-6">
             {/* GitHub */}
             <a
-              href="https://github.com/dharmusisri245"
+              href="https://github.com/Ajay122222"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col items-center text-gray-700 hover:text-black"
+              className="flex flex-col items-center hover:scale-110 transition-transform duration-200"
             >
-              <FaGithub size={32} />
+              <FaGithub size={36} />
               <span className="text-xs mt-1">GitHub</span>
             </a>
-            {}
+
+            {/* LinkedIn */}
             <a
-              href="https://www.linkedin.com/in/dharmendra-gupta-18a81b205/"
+              href="https://www.linkedin.com/in/ajay-kushwaha-26902833a/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col items-center text-blue-700 hover:text-blue-900"
+              className="flex flex-col items-center hover:text-blue-400 hover:scale-110 transition duration-200"
             >
-              <FaLinkedin size={32} />
+              <FaLinkedin size={36} />
               <span className="text-xs mt-1">LinkedIn</span>
             </a>
+
             {/* Instagram */}
             <a
-              href="https://instagram.com/your-instagram-id"
+              href="https://instagram.com/yourusername"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col items-center text-pink-600 hover:text-pink-800"
+              className="flex flex-col items-center hover:text-pink-400 hover:scale-110 transition duration-200"
             >
-              <FaInstagram size={32} />
+              <FaInstagram size={36} />
               <span className="text-xs mt-1">Instagram</span>
             </a>
+
             {/* Facebook */}
             <a
-              href="https://www.facebook.com/share/16k1GXGgZQ/"
+              href="https://facebook.com/yourusername"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col items-center text-blue-600 hover:text-blue-800"
+              className="flex flex-col items-center hover:text-blue-300 hover:scale-110 transition duration-200"
             >
-              <FaFacebook size={32} />
+              <FaFacebook size={36} />
               <span className="text-xs mt-1">Facebook</span>
             </a>
+
             {/* WhatsApp */}
             <a
-              href="https://wa.me/your-whatsapp-number"
+              href="https://www.whatsapp.com/" // your WhatsApp number with country code
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col items-center text-green-600 hover:text-green-800"
+              className="flex flex-col items-center hover:text-green-400 hover:scale-110 transition duration-200"
             >
-              <FaWhatsapp size={32} />
+              <FaWhatsapp size={36} />
               <span className="text-xs mt-1">WhatsApp</span>
             </a>
+
             {/* Phone */}
             <a
-              href="Mo No:+916392239051"
-              className="flex flex-col items-center text-gray-700 hover:text-black"
+              href="tel:+918651808460" // your phone number with country code
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex flex-col items-center hover:text-yellow-200 hover:scale-110 transition duration-200"
             >
-              <FaPhone size={32} />
-              <span className="text-xs mt-1">+916392239051</span>
+              <FaPhone size={36} />
+              <span className="text-xs mt-1">+91 8651808460</span>
             </a>
           </div>
         </div>
